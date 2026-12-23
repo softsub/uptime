@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/subscene.com.ico",
     "slug": "subscene-ofc",
     "status": "up",
-    "uptime": "62.27%",
+    "uptime": "62.30%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.96%",
-    "time": 260,
-    "timeDay": 433,
-    "timeWeek": 316,
-    "timeMonth": 311,
+    "uptimeYear": "63.23%",
+    "time": 261,
+    "timeDay": 278,
+    "timeWeek": 319,
+    "timeMonth": 307,
     "timeYear": 298,
     "dailyMinutesDown": {
       "2026-05-06": 245,
@@ -150,7 +150,6 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
       "2026-11-13": 330
     }
   },
@@ -165,10 +164,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 696,
-    "timeDay": 627,
-    "timeWeek": 612,
-    "timeMonth": 546,
+    "time": 697,
+    "timeDay": 550,
+    "timeWeek": 571,
+    "timeMonth": 545,
     "timeYear": 641,
     "dailyMinutesDown": {}
   },
@@ -184,10 +183,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 607,
-    "timeDay": 418,
-    "timeWeek": 512,
-    "timeMonth": 501,
-    "timeYear": 554,
+    "timeDay": 669,
+    "timeWeek": 526,
+    "timeMonth": 503,
+    "timeYear": 555,
     "dailyMinutesDown": {}
   },
   {
@@ -202,10 +201,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 573,
-    "timeDay": 411,
-    "timeWeek": 460,
+    "timeDay": 384,
+    "timeWeek": 444,
     "timeMonth": 569,
-    "timeYear": 558,
+    "timeYear": 557,
     "dailyMinutesDown": {}
   }
 ]
